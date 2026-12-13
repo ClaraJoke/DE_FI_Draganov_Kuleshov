@@ -1,0 +1,57 @@
+asset,protocol,strategy,pnl_difference
+BTC,close_lag,seminar,0.0
+BTC,close_lag,OU static,0.0
+BTC,close_lag,dynamic,1.4210854715202004e-14
+BTC,close_lag,rolling,1.4210854715202004e-14
+BTC,high_lag,seminar,0.0
+BTC,high_lag,OU static,0.0
+BTC,high_lag,dynamic,0.0
+BTC,high_lag,rolling,1.4210854715202004e-14
+BTC,high_immediate,seminar,0.0
+BTC,high_immediate,OU static,0.0
+BTC,high_immediate,dynamic,1.8474111129762605e-12
+BTC,high_immediate,rolling,0.0
+BTC,high_immediate,static 1x,0.0
+BTC,high_immediate_stress,rolling,0.0
+ETH,close_lag,seminar,0.0
+ETH,close_lag,OU static,0.0
+ETH,close_lag,dynamic,0.0
+ETH,close_lag,rolling,0.0
+ETH,high_lag,seminar,1.8189894035458565e-12
+ETH,high_lag,OU static,0.0
+ETH,high_lag,dynamic,0.0
+ETH,high_lag,rolling,0.0
+ETH,high_immediate,seminar,1.8189894035458565e-12
+ETH,high_immediate,OU static,0.0
+ETH,high_immediate,dynamic,0.0
+ETH,high_immediate,rolling,0.0
+ETH,high_immediate,static 1x,2.842170943040401e-14
+ETH,high_immediate_stress,rolling,0.0
+SOL,close_lag,seminar,1.8474111129762605e-12
+SOL,close_lag,OU static,0.0
+SOL,close_lag,dynamic,1.8189894035458565e-12
+SOL,close_lag,rolling,0.0
+SOL,high_lag,seminar,1.8474111129762605e-12
+SOL,high_lag,OU static,2.842170943040401e-14
+SOL,high_lag,dynamic,1.8189894035458565e-12
+SOL,high_lag,rolling,0.0
+SOL,high_immediate,seminar,1.8474111129762605e-12
+SOL,high_immediate,OU static,2.842170943040401e-14
+SOL,high_immediate,dynamic,1.8474111129762605e-12
+SOL,high_immediate,rolling,0.0
+SOL,high_immediate,static 1x,0.0
+SOL,high_immediate_stress,rolling,0.0
+HYPE,close_lag,seminar,5.684341886080802e-14
+HYPE,close_lag,OU static,0.0
+HYPE,close_lag,dynamic,0.0
+HYPE,close_lag,rolling,0.0
+HYPE,high_lag,seminar,0.0
+HYPE,high_lag,OU static,0.0
+HYPE,high_lag,dynamic,0.0
+HYPE,high_lag,rolling,0.0
+HYPE,high_immediate,seminar,0.0
+HYPE,high_immediate,OU static,0.0
+HYPE,high_immediate,dynamic,0.0
+HYPE,high_immediate,rolling,0.0
+HYPE,high_immediate,static 1x,0.0
+HYPE,high_immediate_stress,rolling,5.684341886080802e-14

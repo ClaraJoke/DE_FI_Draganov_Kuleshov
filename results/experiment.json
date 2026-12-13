@@ -1,0 +1,21 @@
+{
+  "engine": "1.4.0",
+  "data_sha256": "4d4ff7af67288169f64a0da5fbe338715433f58c688ff712f747b54aa3196244",
+  "start": "2026-07-19 00:00:00+00:00",
+  "end": "2026-12-01 00:00:00+00:00",
+  "train_days": 60,
+  "step_days": 7,
+  "paths": 200000,
+  "recomputed_mc": true,
+  "economic": true,
+  "assets": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "HYPE"
+  ],
+  "source": [
+    "Hyperliquid public Info API",
+    "DefiLlama Aave V3 Ethereum USDC base APY"
+  ]
+}

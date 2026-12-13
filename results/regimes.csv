@@ -1,0 +1,417 @@
+asset,protocol,strategy,target_short_leverage,split,regime,hours,net_pnl
+BTC,lending,Aave USDC,0,basis,above,1497,62.228354423839846
+BTC,lending,Aave USDC,0,basis,below,1744,71.97750954420007
+BTC,lending,Aave USDC,0,quarter,2026Q3,1776,68.41449609999472
+BTC,lending,Aave USDC,0,quarter,2026Q4,1465,65.7913678680452
+BTC,close_lag,seminar,0,basis,above,1497,202.95983623699976
+BTC,close_lag,seminar,0,basis,below,1744,-290.07840587792634
+BTC,close_lag,seminar,0,quarter,2026Q3,1776,-87.11856964092658
+BTC,close_lag,seminar,0,quarter,2026Q4,1465,0.0
+BTC,close_lag,OU static,0,basis,above,1497,202.78235545405005
+BTC,close_lag,OU static,0,basis,below,1744,-290.2395762794531
+BTC,close_lag,OU static,0,quarter,2026Q3,1776,-87.45722082540306
+BTC,close_lag,OU static,0,quarter,2026Q4,1465,0.0
+BTC,close_lag,dynamic,0,basis,above,1497,216.8832948356103
+BTC,close_lag,dynamic,0,basis,below,1744,-313.38201821797884
+BTC,close_lag,dynamic,0,quarter,2026Q3,1776,-96.49872338236855
+BTC,close_lag,dynamic,0,quarter,2026Q4,1465,0.0
+BTC,close_lag,rolling,0,basis,above,1497,216.9836605673845
+BTC,close_lag,rolling,0,basis,below,1744,-313.58839322081076
+BTC,close_lag,rolling,0,quarter,2026Q3,1776,-96.60473265342625
+BTC,close_lag,rolling,0,quarter,2026Q4,1465,0.0
+BTC,high_lag,seminar,0,basis,above,1497,202.95983623699976
+BTC,high_lag,seminar,0,basis,below,1744,-295.54418279407764
+BTC,high_lag,seminar,0,quarter,2026Q3,1776,-92.58434655707788
+BTC,high_lag,seminar,0,quarter,2026Q4,1465,0.0
+BTC,high_lag,OU static,0,basis,above,1497,202.78235545405005
+BTC,high_lag,OU static,0,basis,below,1744,-295.67588078750305
+BTC,high_lag,OU static,0,quarter,2026Q3,1776,-92.893525333453
+BTC,high_lag,OU static,0,quarter,2026Q4,1465,0.0
+BTC,high_lag,dynamic,0,basis,above,1497,216.8832948356103
+BTC,high_lag,dynamic,0,basis,below,1744,-312.43545387901395
+BTC,high_lag,dynamic,0,quarter,2026Q3,1776,-95.55215904340366
+BTC,high_lag,dynamic,0,quarter,2026Q4,1465,0.0
+BTC,high_lag,rolling,0,basis,above,1497,212.35247057411834
+BTC,high_lag,rolling,0,basis,below,1744,-306.70125603641463
+BTC,high_lag,rolling,0,quarter,2026Q3,1776,-94.34878546229629
+BTC,high_lag,rolling,0,quarter,2026Q4,1465,0.0
+BTC,high_immediate,seminar,0,basis,above,1497,202.95983623699976
+BTC,high_immediate,seminar,0,basis,below,1744,-295.54418279407764
+BTC,high_immediate,seminar,0,quarter,2026Q3,1776,-92.58434655707788
+BTC,high_immediate,seminar,0,quarter,2026Q4,1465,0.0
+BTC,high_immediate,OU static,0,basis,above,1497,202.78235545405005
+BTC,high_immediate,OU static,0,basis,below,1744,-295.67588078750305
+BTC,high_immediate,OU static,0,quarter,2026Q3,1776,-92.893525333453
+BTC,high_immediate,OU static,0,quarter,2026Q4,1465,0.0
+BTC,high_immediate,dynamic,0,basis,above,1497,712.1956585275038
+BTC,high_immediate,dynamic,0,basis,below,1744,-482.6636922057096
+BTC,high_immediate,dynamic,0,quarter,2026Q3,1776,129.88120558788432
+BTC,high_immediate,dynamic,0,quarter,2026Q4,1465,99.65076073390992
+BTC,high_immediate,rolling,0,basis,above,1497,216.80589124026847
+BTC,high_immediate,rolling,0,basis,below,1744,-312.6230693649195
+BTC,high_immediate,rolling,0,quarter,2026Q3,1776,-95.81717812465104
+BTC,high_immediate,rolling,0,quarter,2026Q4,1465,0.0
+BTC,high_immediate,static 1x,0,basis,above,1497,467.8640310652172
+BTC,high_immediate,static 1x,0,basis,below,1744,-309.31654268486636
+BTC,high_immediate,static 1x,0,quarter,2026Q3,1776,87.82875377660457
+BTC,high_immediate,static 1x,0,quarter,2026Q4,1465,70.71873460374627
+BTC,high_immediate_stress,rolling,0,basis,above,1497,701.9636217407806
+BTC,high_immediate_stress,rolling,0,basis,below,1744,-480.1718190655429
+BTC,high_immediate_stress,rolling,0,quarter,2026Q3,1776,124.42359520521313
+BTC,high_immediate_stress,rolling,0,quarter,2026Q4,1465,97.36820747002457
+BTC,matched,OU static,1,basis,above,1497,467.90023937092883
+BTC,matched,OU static,1,basis,below,1744,-309.34042984020016
+BTC,matched,OU static,1,quarter,2026Q3,1776,87.83557501752875
+BTC,matched,OU static,1,quarter,2026Q4,1465,70.72423451319992
+BTC,matched,dynamic,1,basis,above,1497,405.1762619366509
+BTC,matched,dynamic,1,basis,below,1744,-273.44761067615946
+BTC,matched,dynamic,1,quarter,2026Q3,1776,73.84853776608361
+BTC,matched,dynamic,1,quarter,2026Q4,1465,57.88011349440785
+BTC,matched,rolling,1,basis,above,1497,405.1762619366509
+BTC,matched,rolling,1,basis,below,1744,-273.44761067615946
+BTC,matched,rolling,1,quarter,2026Q3,1776,73.84853776608361
+BTC,matched,rolling,1,quarter,2026Q4,1465,57.88011349440785
+BTC,matched,OU static,2,basis,above,1497,624.0823358707221
+BTC,matched,OU static,2,basis,below,1744,-412.37607113012746
+BTC,matched,OU static,2,quarter,2026Q3,1776,117.2585399540967
+BTC,matched,OU static,2,quarter,2026Q4,1465,94.44772478649793
+BTC,matched,dynamic,2,basis,above,1497,531.2755451202647
+BTC,matched,dynamic,2,basis,below,1744,-356.9796721826169
+BTC,matched,dynamic,2,quarter,2026Q3,1776,100.68700289240951
+BTC,matched,dynamic,2,quarter,2026Q4,1465,73.60887004523829
+BTC,matched,rolling,2,basis,above,1497,531.2755451202647
+BTC,matched,rolling,2,basis,below,1744,-356.9796721826169
+BTC,matched,rolling,2,quarter,2026Q3,1776,100.68700289240951
+BTC,matched,rolling,2,quarter,2026Q4,1465,73.60887004523829
+BTC,matched,OU static,3,basis,above,1497,172.78586982693196
+BTC,matched,OU static,3,basis,below,1744,-203.0480452308384
+BTC,matched,OU static,3,quarter,2026Q3,1776,-30.26217540390644
+BTC,matched,OU static,3,quarter,2026Q4,1465,0.0
+BTC,matched,dynamic,3,basis,above,1497,577.7674995792677
+BTC,matched,dynamic,3,basis,below,1744,-390.23576689997753
+BTC,matched,dynamic,3,quarter,2026Q3,1776,107.7858742050139
+BTC,matched,dynamic,3,quarter,2026Q4,1465,79.74585847427625
+BTC,matched,rolling,3,basis,above,1497,577.7674995792677
+BTC,matched,rolling,3,basis,below,1744,-390.23576689997753
+BTC,matched,rolling,3,quarter,2026Q3,1776,107.7858742050139
+BTC,matched,rolling,3,quarter,2026Q4,1465,79.74585847427625
+BTC,economic_14d,rolling,2,basis,above,1497,531.2755451202647
+BTC,economic_14d,rolling,2,basis,below,1744,-356.9796721826169
+BTC,economic_14d,rolling,2,quarter,2026Q3,1776,100.68700289240951
+BTC,economic_14d,rolling,2,quarter,2026Q4,1465,73.60887004523829
+BTC,economic_30d,rolling,2,basis,above,1497,549.2894298983847
+BTC,economic_30d,rolling,2,basis,below,1744,-378.6587450826628
+BTC,economic_30d,rolling,2,quarter,2026Q3,1776,100.68700289240951
+BTC,economic_30d,rolling,2,quarter,2026Q4,1465,69.9436819233124
+ETH,lending,Aave USDC,0,basis,above,1216,50.6397206088368
+ETH,lending,Aave USDC,0,basis,below,2025,83.56614335920312
+ETH,lending,Aave USDC,0,quarter,2026Q3,1776,68.41449609999472
+ETH,lending,Aave USDC,0,quarter,2026Q4,1465,65.7913678680452
+ETH,close_lag,seminar,0,basis,above,1216,177.133756635998
+ETH,close_lag,seminar,0,basis,below,2025,-337.70740971500345
+ETH,close_lag,seminar,0,quarter,2026Q3,1776,-160.57365307900545
+ETH,close_lag,seminar,0,quarter,2026Q4,1465,0.0
+ETH,close_lag,OU static,0,basis,above,1216,176.2950709884226
+ETH,close_lag,OU static,0,basis,below,2025,-337.3301549981388
+ETH,close_lag,OU static,0,quarter,2026Q3,1776,-161.03508400971623
+ETH,close_lag,OU static,0,quarter,2026Q4,1465,0.0
+ETH,close_lag,dynamic,0,basis,above,1216,371.35638562413624
+ETH,close_lag,dynamic,0,basis,below,2025,-542.5628310712291
+ETH,close_lag,dynamic,0,quarter,2026Q3,1776,-171.20644544709285
+ETH,close_lag,dynamic,0,quarter,2026Q4,1465,0.0
+ETH,close_lag,rolling,0,basis,above,1216,371.35638562413624
+ETH,close_lag,rolling,0,basis,below,2025,-537.3482881016898
+ETH,close_lag,rolling,0,quarter,2026Q3,1776,-165.9919024775536
+ETH,close_lag,rolling,0,quarter,2026Q4,1465,0.0
+ETH,high_lag,seminar,0,basis,above,1216,175.8914492340773
+ETH,high_lag,seminar,0,basis,below,2025,-337.70740971500345
+ETH,high_lag,seminar,0,quarter,2026Q3,1776,-161.81596048092615
+ETH,high_lag,seminar,0,quarter,2026Q4,1465,0.0
+ETH,high_lag,OU static,0,basis,above,1216,175.05349759132878
+ETH,high_lag,OU static,0,basis,below,2025,-337.3301549981388
+ETH,high_lag,OU static,0,quarter,2026Q3,1776,-162.27665740681005
+ETH,high_lag,OU static,0,quarter,2026Q4,1465,0.0
+ETH,high_lag,dynamic,0,basis,above,1216,162.19953056833037
+ETH,high_lag,dynamic,0,basis,below,2025,-327.509378583949
+ETH,high_lag,dynamic,0,quarter,2026Q3,1776,-165.30984801561863
+ETH,high_lag,dynamic,0,quarter,2026Q4,1465,0.0
+ETH,high_lag,rolling,0,basis,above,1216,162.19953056833037
+ETH,high_lag,rolling,0,basis,below,2025,-327.509378583949
+ETH,high_lag,rolling,0,quarter,2026Q3,1776,-165.30984801561863
+ETH,high_lag,rolling,0,quarter,2026Q4,1465,0.0
+ETH,high_immediate,seminar,0,basis,above,1216,175.8914492340773
+ETH,high_immediate,seminar,0,basis,below,2025,-337.70740971500345
+ETH,high_immediate,seminar,0,quarter,2026Q3,1776,-161.81596048092615
+ETH,high_immediate,seminar,0,quarter,2026Q4,1465,0.0
+ETH,high_immediate,OU static,0,basis,above,1216,175.05349759132878
+ETH,high_immediate,OU static,0,basis,below,2025,-337.3301549981388
+ETH,high_immediate,OU static,0,quarter,2026Q3,1776,-162.27665740681005
+ETH,high_immediate,OU static,0,quarter,2026Q4,1465,0.0
+ETH,high_immediate,dynamic,0,basis,above,1216,161.88765902017258
+ETH,high_immediate,dynamic,0,basis,below,2025,-327.0795782861551
+ETH,high_immediate,dynamic,0,quarter,2026Q3,1776,-165.1919192659825
+ETH,high_immediate,dynamic,0,quarter,2026Q4,1465,0.0
+ETH,high_immediate,rolling,0,basis,above,1216,161.88765902017258
+ETH,high_immediate,rolling,0,basis,below,2025,-327.0795782861551
+ETH,high_immediate,rolling,0,quarter,2026Q3,1776,-165.1919192659825
+ETH,high_immediate,rolling,0,quarter,2026Q4,1465,0.0
+ETH,high_immediate,static 1x,0,basis,above,1216,1255.6477361699144
+ETH,high_immediate,static 1x,0,basis,below,2025,-1095.1736701539485
+ETH,high_immediate,static 1x,0,quarter,2026Q3,1776,105.33999077151748
+ETH,high_immediate,static 1x,0,quarter,2026Q4,1465,55.13407524444847
+ETH,high_immediate_stress,rolling,0,basis,above,1216,367.10760733703137
+ETH,high_immediate_stress,rolling,0,basis,below,2025,-529.7196269349788
+ETH,high_immediate_stress,rolling,0,quarter,2026Q3,1776,-162.61201959794744
+ETH,high_immediate_stress,rolling,0,quarter,2026Q4,1465,0.0
+ETH,matched,OU static,1,basis,above,1216,1255.7486992826234
+ETH,matched,OU static,1,basis,below,2025,-1095.26165475796
+ETH,matched,OU static,1,quarter,2026Q3,1776,105.34849768087042
+ETH,matched,OU static,1,quarter,2026Q4,1465,55.13854684379294
+ETH,matched,dynamic,1,basis,above,1216,947.0816787357071
+ETH,matched,dynamic,1,basis,below,2025,-828.3947583103345
+ETH,matched,dynamic,1,quarter,2026Q3,1776,81.32979959102158
+ETH,matched,dynamic,1,quarter,2026Q4,1465,37.35712083435101
+ETH,matched,rolling,1,basis,above,1216,947.0816787357071
+ETH,matched,rolling,1,basis,below,2025,-828.3947583103345
+ETH,matched,rolling,1,quarter,2026Q3,1776,81.32979959102158
+ETH,matched,rolling,1,quarter,2026Q4,1465,37.35712083435101
+ETH,matched,OU static,2,basis,above,1216,336.5061705295193
+ETH,matched,OU static,2,basis,below,2025,-442.3985260697282
+ETH,matched,OU static,2,quarter,2026Q3,1776,-105.89235554020888
+ETH,matched,OU static,2,quarter,2026Q4,1465,0.0
+ETH,matched,dynamic,2,basis,above,1216,1320.8976060001114
+ETH,matched,dynamic,2,basis,below,2025,-1157.1542277900953
+ETH,matched,dynamic,2,quarter,2026Q3,1776,109.08380406913784
+ETH,matched,dynamic,2,quarter,2026Q4,1465,54.65957414087825
+ETH,matched,rolling,2,basis,above,1216,1320.8976060001114
+ETH,matched,rolling,2,basis,below,2025,-1157.1542277900953
+ETH,matched,rolling,2,quarter,2026Q3,1776,109.08380406913784
+ETH,matched,rolling,2,quarter,2026Q4,1465,54.65957414087825
+ETH,matched,OU static,3,basis,above,1216,131.80453918470448
+ETH,matched,OU static,3,basis,below,2025,-306.1254717799984
+ETH,matched,OU static,3,quarter,2026Q3,1776,-174.32093259529393
+ETH,matched,OU static,3,quarter,2026Q4,1465,0.0
+ETH,matched,dynamic,3,basis,above,1216,1403.7860765135374
+ETH,matched,dynamic,3,basis,below,2025,-1228.9536465422389
+ETH,matched,dynamic,3,quarter,2026Q3,1776,118.46468310308228
+ETH,matched,dynamic,3,quarter,2026Q4,1465,56.36774686821627
+ETH,matched,rolling,3,basis,above,1216,1403.7860765135374
+ETH,matched,rolling,3,basis,below,2025,-1228.9536465422389
+ETH,matched,rolling,3,quarter,2026Q3,1776,118.46468310308228
+ETH,matched,rolling,3,quarter,2026Q4,1465,56.36774686821627
+ETH,economic_14d,rolling,2,basis,above,1216,1320.8976060001114
+ETH,economic_14d,rolling,2,basis,below,2025,-1157.1542277900953
+ETH,economic_14d,rolling,2,quarter,2026Q3,1776,109.08380406913784
+ETH,economic_14d,rolling,2,quarter,2026Q4,1465,54.65957414087825
+ETH,economic_30d,rolling,2,basis,above,1216,1414.9883216786857
+ETH,economic_30d,rolling,2,basis,below,2025,-1253.3727144511413
+ETH,economic_30d,rolling,2,quarter,2026Q3,1776,109.08380406913784
+ETH,economic_30d,rolling,2,quarter,2026Q4,1465,52.53180315840655
+SOL,lending,Aave USDC,0,basis,above,1471,61.454222437296266
+SOL,lending,Aave USDC,0,basis,below,1770,72.75164153074365
+SOL,lending,Aave USDC,0,quarter,2026Q3,1776,68.41449609999472
+SOL,lending,Aave USDC,0,quarter,2026Q4,1465,65.7913678680452
+SOL,close_lag,seminar,0,basis,above,1471,1028.5752402566632
+SOL,close_lag,seminar,0,basis,below,1770,-1255.1265947673764
+SOL,close_lag,seminar,0,quarter,2026Q3,1776,-226.55135451071328
+SOL,close_lag,seminar,0,quarter,2026Q4,1465,0.0
+SOL,close_lag,OU static,0,basis,above,1471,1028.133599665769
+SOL,close_lag,OU static,0,basis,below,1770,-1255.0482771646948
+SOL,close_lag,OU static,0,quarter,2026Q3,1776,-226.9146774989258
+SOL,close_lag,OU static,0,quarter,2026Q4,1465,0.0
+SOL,close_lag,dynamic,0,basis,above,1471,2900.805806709639
+SOL,close_lag,dynamic,0,basis,below,1770,-2758.879765280326
+SOL,close_lag,dynamic,0,quarter,2026Q3,1776,96.97853825147831
+SOL,close_lag,dynamic,0,quarter,2026Q4,1465,44.94750317783473
+SOL,close_lag,rolling,0,basis,above,1471,991.0304516477936
+SOL,close_lag,rolling,0,basis,below,1770,-1224.0725111759966
+SOL,close_lag,rolling,0,quarter,2026Q3,1776,-233.04205952820303
+SOL,close_lag,rolling,0,quarter,2026Q4,1465,0.0
+SOL,high_lag,seminar,0,basis,above,1471,766.319801263262
+SOL,high_lag,seminar,0,basis,below,1770,-999.6144493666725
+SOL,high_lag,seminar,0,quarter,2026Q3,1776,-233.2946481034105
+SOL,high_lag,seminar,0,quarter,2026Q4,1465,0.0
+SOL,high_lag,OU static,0,basis,above,1471,765.757015526493
+SOL,high_lag,OU static,0,basis,below,1770,-999.4598640297063
+SOL,high_lag,OU static,0,quarter,2026Q3,1776,-233.70284850321332
+SOL,high_lag,OU static,0,quarter,2026Q4,1465,0.0
+SOL,high_lag,dynamic,0,basis,above,1471,2900.805806709639
+SOL,high_lag,dynamic,0,basis,below,1770,-2758.879765280326
+SOL,high_lag,dynamic,0,quarter,2026Q3,1776,96.97853825147831
+SOL,high_lag,dynamic,0,quarter,2026Q4,1465,44.94750317783473
+SOL,high_lag,rolling,0,basis,above,1471,991.0304516477936
+SOL,high_lag,rolling,0,basis,below,1770,-1217.6530889557198
+SOL,high_lag,rolling,0,quarter,2026Q3,1776,-226.6226373079262
+SOL,high_lag,rolling,0,quarter,2026Q4,1465,0.0
+SOL,high_immediate,seminar,0,basis,above,1471,766.319801263262
+SOL,high_immediate,seminar,0,basis,below,1770,-999.6144493666725
+SOL,high_immediate,seminar,0,quarter,2026Q3,1776,-233.2946481034105
+SOL,high_immediate,seminar,0,quarter,2026Q4,1465,0.0
+SOL,high_immediate,OU static,0,basis,above,1471,765.757015526493
+SOL,high_immediate,OU static,0,basis,below,1770,-999.4598640297063
+SOL,high_immediate,OU static,0,quarter,2026Q3,1776,-233.70284850321332
+SOL,high_immediate,OU static,0,quarter,2026Q4,1465,0.0
+SOL,high_immediate,dynamic,0,basis,above,1471,764.1665454158283
+SOL,high_immediate,dynamic,0,basis,below,1770,-1006.9997393628528
+SOL,high_immediate,dynamic,0,quarter,2026Q3,1776,-242.83319394702448
+SOL,high_immediate,dynamic,0,quarter,2026Q4,1465,0.0
+SOL,high_immediate,rolling,0,basis,above,1471,769.156484870191
+SOL,high_immediate,rolling,0,basis,below,1770,-1007.1059969985381
+SOL,high_immediate,rolling,0,quarter,2026Q3,1776,-237.94951212834712
+SOL,high_immediate,rolling,0,quarter,2026Q4,1465,0.0
+SOL,high_immediate,static 1x,0,basis,above,1471,2252.292275043761
+SOL,high_immediate,static 1x,0,basis,below,1770,-2128.0475395923004
+SOL,high_immediate,static 1x,0,quarter,2026Q3,1776,83.3882047824045
+SOL,high_immediate,static 1x,0,quarter,2026Q4,1465,40.856530669056156
+SOL,high_immediate_stress,rolling,0,basis,above,1471,3104.11345366583
+SOL,high_immediate_stress,rolling,0,basis,below,1770,-2963.265239542414
+SOL,high_immediate_stress,rolling,0,quarter,2026Q3,1776,94.9477162185085
+SOL,high_immediate_stress,rolling,0,quarter,2026Q4,1465,45.90049790490775
+SOL,matched,OU static,1,basis,above,1471,2251.949126437452
+SOL,matched,OU static,1,basis,below,1770,-2127.7234684468312
+SOL,matched,OU static,1,quarter,2026Q3,1776,83.37542680864681
+SOL,matched,OU static,1,quarter,2026Q4,1465,40.85023118197387
+SOL,matched,dynamic,1,basis,above,1471,1748.969301840887
+SOL,matched,dynamic,1,basis,below,1770,-1660.6421895336898
+SOL,matched,dynamic,1,quarter,2026Q3,1776,60.97541332982473
+SOL,matched,dynamic,1,quarter,2026Q4,1465,27.351698977372507
+SOL,matched,rolling,1,basis,above,1471,1748.969301840887
+SOL,matched,rolling,1,basis,below,1770,-1660.6421895336898
+SOL,matched,rolling,1,quarter,2026Q3,1776,60.97541332982473
+SOL,matched,rolling,1,quarter,2026Q4,1465,27.351698977372507
+SOL,matched,OU static,2,basis,above,1471,930.9210771322214
+SOL,matched,OU static,2,basis,below,1770,-1118.3539086491237
+SOL,matched,OU static,2,quarter,2026Q3,1776,-187.4328315169023
+SOL,matched,OU static,2,quarter,2026Q4,1465,0.0
+SOL,matched,dynamic,2,basis,above,1471,2312.0838911921237
+SOL,matched,dynamic,2,basis,below,1770,-2197.0531343708535
+SOL,matched,dynamic,2,quarter,2026Q3,1776,78.35298758569843
+SOL,matched,dynamic,2,quarter,2026Q4,1465,36.67776923557176
+SOL,matched,rolling,2,basis,above,1471,2399.1573049550752
+SOL,matched,rolling,2,basis,below,1770,-2288.3554574259106
+SOL,matched,rolling,2,quarter,2026Q3,1776,78.35298758569843
+SOL,matched,rolling,2,quarter,2026Q4,1465,32.44885994346623
+SOL,matched,OU static,3,basis,above,1471,642.5329033241233
+SOL,matched,OU static,3,basis,below,1770,-876.5996220357538
+SOL,matched,OU static,3,quarter,2026Q3,1776,-234.06671871163053
+SOL,matched,OU static,3,quarter,2026Q4,1465,0.0
+SOL,matched,dynamic,3,basis,above,1471,2502.2761644850125
+SOL,matched,dynamic,3,basis,below,1770,-2376.382443273773
+SOL,matched,dynamic,3,quarter,2026Q3,1776,87.7503990492769
+SOL,matched,dynamic,3,quarter,2026Q4,1465,38.143322161962715
+SOL,matched,rolling,3,basis,above,1471,2656.393029919589
+SOL,matched,rolling,3,basis,below,1770,-2529.711394742062
+SOL,matched,rolling,3,quarter,2026Q3,1776,87.7503990492769
+SOL,matched,rolling,3,quarter,2026Q4,1465,38.93123612825002
+SOL,economic_14d,rolling,2,basis,above,1471,2312.0838911921237
+SOL,economic_14d,rolling,2,basis,below,1770,-2197.0531343708535
+SOL,economic_14d,rolling,2,quarter,2026Q3,1776,78.35298758569843
+SOL,economic_14d,rolling,2,quarter,2026Q4,1465,36.67776923557176
+SOL,economic_30d,rolling,2,basis,above,1471,2361.008001128361
+SOL,economic_30d,rolling,2,basis,below,1770,-2253.543478225265
+SOL,economic_30d,rolling,2,quarter,2026Q3,1776,78.35298758569843
+SOL,economic_30d,rolling,2,quarter,2026Q4,1465,29.111535317397284
+HYPE,lending,Aave USDC,0,basis,above,986,41.597535626237004
+HYPE,lending,Aave USDC,0,basis,below,2255,92.60832834180292
+HYPE,lending,Aave USDC,0,quarter,2026Q3,1776,68.41449609999472
+HYPE,lending,Aave USDC,0,quarter,2026Q4,1465,65.7913678680452
+HYPE,close_lag,seminar,0,basis,above,986,194.90604260320652
+HYPE,close_lag,seminar,0,basis,below,2255,-653.247676156916
+HYPE,close_lag,seminar,0,quarter,2026Q3,1776,-458.34163355370947
+HYPE,close_lag,seminar,0,quarter,2026Q4,1465,0.0
+HYPE,close_lag,OU static,0,basis,above,986,194.8552937847071
+HYPE,close_lag,OU static,0,basis,below,2255,-653.2694594923069
+HYPE,close_lag,OU static,0,quarter,2026Q3,1776,-458.41416570759975
+HYPE,close_lag,OU static,0,quarter,2026Q4,1465,0.0
+HYPE,close_lag,dynamic,0,basis,above,986,194.8552937847071
+HYPE,close_lag,dynamic,0,basis,below,2255,-653.2694594923069
+HYPE,close_lag,dynamic,0,quarter,2026Q3,1776,-458.41416570759975
+HYPE,close_lag,dynamic,0,quarter,2026Q4,1465,0.0
+HYPE,close_lag,rolling,0,basis,above,986,194.8552937847071
+HYPE,close_lag,rolling,0,basis,below,2255,-653.2694594923069
+HYPE,close_lag,rolling,0,quarter,2026Q3,1776,-458.41416570759975
+HYPE,close_lag,rolling,0,quarter,2026Q4,1465,0.0
+HYPE,high_lag,seminar,0,basis,above,986,194.90604260320652
+HYPE,high_lag,seminar,0,basis,below,2255,-638.4668688264464
+HYPE,high_lag,seminar,0,quarter,2026Q3,1776,-443.5608262232399
+HYPE,high_lag,seminar,0,quarter,2026Q4,1465,0.0
+HYPE,high_lag,OU static,0,basis,above,986,194.8552937847071
+HYPE,high_lag,OU static,0,basis,below,2255,-638.470291442196
+HYPE,high_lag,OU static,0,quarter,2026Q3,1776,-443.61499765748886
+HYPE,high_lag,OU static,0,quarter,2026Q4,1465,0.0
+HYPE,high_lag,dynamic,0,basis,above,986,194.8552937847071
+HYPE,high_lag,dynamic,0,basis,below,2255,-638.470291442196
+HYPE,high_lag,dynamic,0,quarter,2026Q3,1776,-443.61499765748886
+HYPE,high_lag,dynamic,0,quarter,2026Q4,1465,0.0
+HYPE,high_lag,rolling,0,basis,above,986,194.8552937847071
+HYPE,high_lag,rolling,0,basis,below,2255,-638.470291442196
+HYPE,high_lag,rolling,0,quarter,2026Q3,1776,-443.61499765748886
+HYPE,high_lag,rolling,0,quarter,2026Q4,1465,0.0
+HYPE,high_immediate,seminar,0,basis,above,986,194.90604260320652
+HYPE,high_immediate,seminar,0,basis,below,2255,-638.4668688264464
+HYPE,high_immediate,seminar,0,quarter,2026Q3,1776,-443.5608262232399
+HYPE,high_immediate,seminar,0,quarter,2026Q4,1465,0.0
+HYPE,high_immediate,OU static,0,basis,above,986,194.8552937847071
+HYPE,high_immediate,OU static,0,basis,below,2255,-638.470291442196
+HYPE,high_immediate,OU static,0,quarter,2026Q3,1776,-443.61499765748886
+HYPE,high_immediate,OU static,0,quarter,2026Q4,1465,0.0
+HYPE,high_immediate,dynamic,0,basis,above,986,194.8552937847071
+HYPE,high_immediate,dynamic,0,basis,below,2255,-638.470291442196
+HYPE,high_immediate,dynamic,0,quarter,2026Q3,1776,-443.61499765748886
+HYPE,high_immediate,dynamic,0,quarter,2026Q4,1465,0.0
+HYPE,high_immediate,rolling,0,basis,above,986,194.8552937847071
+HYPE,high_immediate,rolling,0,basis,below,2255,-638.470291442196
+HYPE,high_immediate,rolling,0,quarter,2026Q3,1776,-443.61499765748886
+HYPE,high_immediate,rolling,0,quarter,2026Q4,1465,0.0
+HYPE,high_immediate,static 1x,0,basis,above,986,1198.5904126111
+HYPE,high_immediate,static 1x,0,basis,below,2255,-983.5886758696997
+HYPE,high_immediate,static 1x,0,quarter,2026Q3,1776,112.22060750397213
+HYPE,high_immediate,static 1x,0,quarter,2026Q4,1465,102.7811292374281
+HYPE,high_immediate_stress,rolling,0,basis,above,986,194.80186740444515
+HYPE,high_immediate_stress,rolling,0,basis,below,2255,-638.4273244206561
+HYPE,high_immediate_stress,rolling,0,quarter,2026Q3,1776,-443.62545701621093
+HYPE,high_immediate_stress,rolling,0,quarter,2026Q4,1465,0.0
+HYPE,matched,OU static,1,basis,above,986,1198.7897695549473
+HYPE,matched,OU static,1,basis,below,2255,-983.75212105436
+HYPE,matched,OU static,1,quarter,2026Q3,1776,112.23934807233672
+HYPE,matched,OU static,1,quarter,2026Q4,1465,102.79830042825051
+HYPE,matched,dynamic,1,basis,above,986,922.0801664151331
+HYPE,matched,dynamic,1,basis,below,2255,-769.1066151878476
+HYPE,matched,dynamic,1,quarter,2026Q3,1776,84.87993245648613
+HYPE,matched,dynamic,1,quarter,2026Q4,1465,68.09361877079937
+HYPE,matched,rolling,1,basis,above,986,922.0801664151331
+HYPE,matched,rolling,1,basis,below,2255,-769.1066151878476
+HYPE,matched,rolling,1,quarter,2026Q3,1776,84.87993245648613
+HYPE,matched,rolling,1,quarter,2026Q4,1465,68.09361877079937
+HYPE,matched,OU static,2,basis,above,986,481.42555631826144
+HYPE,matched,OU static,2,basis,below,2255,-881.397821541299
+HYPE,matched,OU static,2,quarter,2026Q3,1776,-399.97226522303754
+HYPE,matched,OU static,2,quarter,2026Q4,1465,0.0
+HYPE,matched,dynamic,2,basis,above,986,1192.2022109179252
+HYPE,matched,dynamic,2,basis,below,2255,-995.4115089179995
+HYPE,matched,dynamic,2,quarter,2026Q3,1776,110.49550494343566
+HYPE,matched,dynamic,2,quarter,2026Q4,1465,86.29519705649
+HYPE,matched,rolling,2,basis,above,986,1192.2022109179252
+HYPE,matched,rolling,2,basis,below,2255,-995.4115089179995
+HYPE,matched,rolling,2,quarter,2026Q3,1776,110.49550494343566
+HYPE,matched,rolling,2,quarter,2026Q4,1465,86.29519705649
+HYPE,matched,OU static,3,basis,above,986,-264.4257996880351
+HYPE,matched,OU static,3,basis,below,2255,-181.97863306792533
+HYPE,matched,OU static,3,quarter,2026Q3,1776,-446.40443275596044
+HYPE,matched,OU static,3,quarter,2026Q4,1465,0.0
+HYPE,matched,dynamic,3,basis,above,986,1329.7683797787795
+HYPE,matched,dynamic,3,basis,below,2255,-1109.6713576681577
+HYPE,matched,dynamic,3,quarter,2026Q3,1776,123.9622292343247
+HYPE,matched,dynamic,3,quarter,2026Q4,1465,96.13479287629707
+HYPE,matched,rolling,3,basis,above,986,1345.2672865037166
+HYPE,matched,rolling,3,basis,below,2255,-1121.426445051562
+HYPE,matched,rolling,3,quarter,2026Q3,1776,125.3657063109531
+HYPE,matched,rolling,3,quarter,2026Q4,1465,98.47513514120146
+HYPE,economic_14d,rolling,2,basis,above,986,1192.2022109179252
+HYPE,economic_14d,rolling,2,basis,below,2255,-995.4115089179995
+HYPE,economic_14d,rolling,2,quarter,2026Q3,1776,110.49550494343566
+HYPE,economic_14d,rolling,2,quarter,2026Q4,1465,86.29519705649
+HYPE,economic_30d,rolling,2,basis,above,986,1216.5308901080898
+HYPE,economic_30d,rolling,2,basis,below,2255,-1025.5287988404198
+HYPE,economic_30d,rolling,2,quarter,2026Q3,1776,110.00119727203128
+HYPE,economic_30d,rolling,2,quarter,2026Q4,1465,81.00089399563876

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.tmp
+results_check/
+results_new/
+results_full_mc/
+data_new*.zip
